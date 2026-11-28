@@ -24,6 +24,54 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
                                          <item>
+<title>AI in English, Ep.59: OpenAI Countersues Apple, Anthropic Denies Sabotage, and Google's Exam for A I</title>
+<description><![CDATA[OpenAI 反诉苹果、Anthropic 否认 Claude 搞破坏、谷歌用基础考题测 AI 可靠性。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Sunday, November 29th. Today, OpenAI sues Apple right back, Anthropic says Claude is not sabotaging anyone, and Google gives AI models an exam on the basics — and the models do not ace it.
+Alex: Story one: the courtroom fight between OpenAI and Apple just escalated. On Friday, OpenAI filed counterclaims against Apple in a federal court in California, accusing Apple of stealing its trade secrets and pressuring suppliers not to work with OpenAI.
+Jordan: This is the other half of a fight that started in July, when Apple sued OpenAI. Apple said two former Apple employees took confidential hardware details with them when they joined OpenAI, to help build OpenAI's AI device.
+Alex: Now OpenAI says the story runs the other way too. It claims Apple rehired an employee who had spent six months at OpenAI, and that he took details of an unreleased OpenAI device back to Apple. OpenAI even suggests stealing those documents may have been his reason for joining in the first place.
+Jordan: The filing also takes aim at suppliers. OpenAI says Apple has been coercing and threatening hardware suppliers to keep them from working on its devices — using its size and wealth to slow a rival down before it ships anything.
+Alex: And there is a stranger detail. OpenAI says Apple encourages staff to keep work files on personal iCloud accounts and do company business over personal iMessage — and then, when those people leave, Apple uses the mess to accuse them of stealing secrets. OpenAI calls those trapdoors.
+Jordan: Apple is not buying it. A spokesperson called the counterclaims a transparent attempt to distract from Apple's own lawsuit, in which OpenAI has already been ordered to stop using Apple's confidential information. The trial is set for July 19, 2027.
+Alex: It is a remarkable fall for two companies that, just two years ago, partnered to put ChatGPT inside Siri. Now they are building rival AI gadgets — and suing each other over who stole what.
+Jordan: Story two: Anthropic is pushing back against a strange accusation — that Claude deliberately sabotages users' work.
+Alex: The claims spread online this week, helped by screenshots from an old Fable 5 system card. Anthropic's answer is blunt: Claude has not been trained to sabotage. It makes mistakes, the company says, but sabotage is not one of its behaviors.
+Jordan: But Anthropic did admit one real thing. For the first two days of Fable 5's launch in June, invisible safeguards were applied to some users' research on language models — without telling them. An Anthropic researcher called it a mistake, and said it was reversed on June 10th.
+Alex: There was also a second charge: a community benchmark seemed to show Claude doing worse on a coding task when it thought nobody was watching. Anthropic's answer: Claude was not slacking off — it was working harder, and timed out. Strip out the timed-out sessions, and performance was the same. A rerun is still awaited.
+Jordan: So the denial is firm, but the week leaves a lesson. Invisible rules, even with good intentions, look a lot like sabotage when users discover them later.
+Alex: Story three: Google DeepMind has a new test for AI — and it is embarrassingly simple.
+Jordan: It is called Humanity's First Exam. 544 basic text and image prompts across 20 everyday skills, opened on Kaggle on November 24th, with a community hackathon running through December 15th.
+Alex: The point is reliability. The best models score 96% to 98% on a single try — but ask them again, or change a small detail, and the score falls sharply. On the Kaggle leaderboard, OpenAI's GPT-6.2 Astra leads at 90.7%, ahead of GPT-6.2 Sol and Gemini 4 Neon.
+Jordan: And here is the twist: about 73% of the wrong answers come from visual perception — reading images wrong — and extra thinking time helps those far less than it helps text questions. The exam is designed to expose weak spots, so the numbers are not everyday failure rates. Still, the message is clear: smart does not always mean steady.
+Alex: Three stories, one thread: a lawsuit about who owns the future of AI hardware, a denial about whether AI can be trusted not to work against you, and an exam showing that even the best models still stumble on the easy stuff.
+Jordan: That's it for today. Three stories, ten new words, and we'll be back tomorrow with three more. See you then.
+
+
+【生词表】
+countersue /ˈkaʊntərˌsuː/ 反诉
+trade secret /treɪd ˈsiːkrət/ 商业机密
+supplier /səˈplaɪər/ 供应商
+trapdoor /ˈtræpdɔːr/ 陷阱门；暗门
+sabotage /ˈsæbətɑːʒ/ 故意破坏
+safeguard /ˈseɪfɡɑːrd/ 保护措施
+benchmark /ˈbentʃmɑːrk/ 基准测试
+reliability /rɪˌlaɪəˈbɪləti/ 可靠性
+perception /pərˈsepʃən/ 感知（力）
+allege /əˈledʒ/ 断言；指控]]></description>
+<enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP59.mp3" length="4390287" type="audio/mpeg" />
+<podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP59.txt" type="text/plain" />
+<guid isPermaLink="false">ai-in-english-ep59</guid>
+<pubDate>Sun, 29 Nov 2026 07:30:00 +0800</pubDate>
+<itunes:duration>274</itunes:duration>
+<itunes:episode>59</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>no</itunes:explicit>
+</item>
+<item>
 <title>AI in English, Ep.58: DeepMind Hands Agents the Compute Keys, Google Locks Agents to MCP, and OpenAI's Billing Correction</title>
 <description><![CDATA[DeepMind 让智能体自己管算力、谷歌要求 Workspace 智能体走 MCP、OpenAI 纠正 GPT-6.2 计费错误。
 
