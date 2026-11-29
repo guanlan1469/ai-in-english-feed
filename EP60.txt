@@ -1,0 +1,20 @@
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Monday, November 30th. Today, Nvidia cuts off chip shipments to four countries, Anthropic's stock climbs back above its IPO price, and SAP weighs 10,000 job cuts as AI reshapes the software business.
+Alex: Story one: Nvidia has told its manufacturing partners to stop shipping AI servers to four countries in Southeast Asia — Malaysia, Singapore, Thailand, and Indonesia.
+Jordan: The report comes from the Financial Times, citing three people familiar with the matter. The concern, according to US lawmakers, is that chips sent to these countries could be diverted onward to China through intermediaries.
+Alex: Nvidia is not the only one under scrutiny. Its chief executive, Jensen Huang, faces closed-door questioning in the House on Tuesday, and public testimony before the Senate Banking Committee on Thursday.
+Jordan: The stakes are high, because these four countries have become major stops on the route for AI hardware — and for the data centers that run on it. Cutting off shipments is a blunt tool, but it shows how export controls are now enforced in practice, not just on paper.
+Alex: And it puts Nvidia in an awkward spot: it has to police where its chips end up, while still selling as many of them as it can.
+Jordan: Story two: Anthropic's wild first week as a public company ended on a high note.
+Alex: On Friday, the stock jumped almost 11%, to close at $91.88 — back above the $83 IPO price, after two days below it.
+Jordan: The first week had all three acts. Anthropic listed on the Nasdaq on November 19th at $83 a share, opened at $111.50, and closed its first day at $97.17.
+Alex: Then came the slide. By Wednesday, the stock had fallen to $73.85 at its lowest point — about 11% under the IPO price.
+Jordan: Friday's rebound recovered about 24% from that low, and left Anthropic worth roughly $1.26 trillion. The message from the market is simple: the AI boom is real, but the ride is volatile.
+Alex: Still, one week does not settle a valuation. The question now is whether Anthropic can turn record revenue into steady profit — and whether investors stay patient while it tries.
+Jordan: Story three: SAP, Europe's most valuable tech company, is weighing at least 10,000 job cuts as part of an AI-driven restructuring.
+Alex: The reports come from Bloomberg and Reuters, citing people familiar with the plans. 10,000 jobs is about 9% of SAP's workforce of more than 113,000 people.
+Jordan: Every department has been asked where roles could go, with product development, engineering, and sales reportedly under particular focus. SAP says no decisions have been made, and that it keeps reviewing how its workforce should evolve as AI reshapes the business.
+Alex: This would be the second big overhaul in three years. In early 2024, SAP restructured around 8,000 jobs, also to make room for AI.
+Jordan: The pattern is hard to miss. AI is no longer just a product these companies sell — it is now a reason to redraw the org chart, even at the companies that build the software.
+Alex: Three stories, one thread: chips are being rerouted by politics, a hot stock is being repriced by the day, and the software giants are using AI to reshape themselves from the inside.
+Jordan: That's it for today. Three stories, ten new words, and we'll be back tomorrow with three more. See you then.
