@@ -23,7 +23,56 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-                                         <item>
+                                                                                  <item>
+                                         <title>AI in English, Ep.61: OpenAI and Anthropic Call for Limits, Models Retire, and Huang Faces Congress</title>
+                                         <description><![CDATA[OpenAI 与 Anthropic 同日呼吁给 AI 限速、十三个模型十二天内退役、黄仁勋赴国会作证。
+
+                                         【本期英文全文】
+
+                                         Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+                                         Jordan: And I'm Jordan. It's Tuesday, December first. Today, OpenAI and Anthropic both call for limits on AI itself, thirteen AI models head for retirement in twelve days, and Nvidia's Jensen Huang faces Congress.
+                                         Alex: Story one: on the same day, the two biggest AI labs in the West both said the industry needs to slow down.
+                                         Jordan: In the morning, Anthropic's chief executive, Dario Amodei, published an essay called We Must Pace the Frontier, Part Two. He said Anthropic is delaying its next big training run by at least six weeks, from November to January, to work on security and alignment.
+                                         Alex: He also asked Congress for mandatory speed limits of sixty to ninety days on recursive self-improvement — the moment when an AI model starts helping to build its own successor.
+                                         Jordan: Hours later, on ChatGPT's fourth birthday, OpenAI answered with its own essay: People must remain in control of the future. Sam Altman and Greg Brockman proposed two principles — evolving limits on how much smarter than people superintelligence should be allowed to get, and mandatory safeguard proofs before crossing each capability threshold.
+                                         Alex: OpenAI also admitted something new: in September, it paused training and evaluation of its most capable models to do safety and security work.
+                                         Jordan: And what was Google doing while its rivals discovered their love of brakes? Shipping. On the same day, Google passed Anthropic in daily spending on OpenRouter, a week after passing OpenAI.
+                                         Alex: So the race now has two speeds: two labs asking for guardrails, and one lab sprinting ahead. The question is whether the guardrails arrive before the next leap.
+                                         Jordan: Story two: if you build on AI models, check your calendar — thirteen models and services end or reroute between November thirtieth and December eleventh.
+                                         Alex: It started yesterday. Anthropic retired Claude Sonnet 4.5 from its API, and OpenAI shut down Agent Builder, its Evals dashboard, and the prompts API — three tools developers built on.
+                                         Jordan: Today, December first, three OpenAI image models end, and requests naming Gemini 2.5 Pro or Gemini 2.5 Flash start being answered by other Google models instead.
+                                         Alex: The biggest date is December eleventh, when the whole GPT-5 family, plus o3 and o3-pro, comes to an end — replaced by the GPT-6 generation. And on December fifteenth, OpenAI stops accepting new fine-tuning jobs altogether.
+                                         Jordan: Story three: Nvidia's Jensen Huang walks into Congress today, and this is the week the chip war gets personal.
+                                         Alex: Huang is sitting for a closed-door interview with three House committees — Foreign Affairs, Intelligence, and the Select Committee on China. On Wednesday, Nvidia's general counsel, Tim Teter, faces the same panels.
+                                         Jordan: Then on Thursday, Huang testifies in public before the Senate Banking Committee, as the only witness, at a hearing called Protecting America's AI Advantage: Oversight of US Export Controls.
+                                         Alex: The question at the center of it all: did advanced Nvidia chips reach China through intermediaries, despite US export rules?
+                                         Jordan: Nvidia says it is responding. The company is deploying new chip-tracking technology and naming a chief compliance officer to curb illegal diversion.
+                                         Alex: Three days of testimony, one company at the center of the AI boom, and rules that could reshape how chips move around the world.
+                                         Jordan: Three stories, one thread: the labs want to slow down, the old models are being switched off, and the man who sells the chips has to answer for where they go.
+                                         Alex: That's it for today. Three stories, ten new words, and we'll be back tomorrow with three more. See you then.
+
+
+                                         【生词表】
+                                         frontier /ˈfrʌn.tɪər/ 前沿；边界
+                                         recursive /rɪˈkɜːr.sɪv/ 递归的；循环往复的
+                                         self-improvement /ˌself.ɪmˈpruːv.mənt/ 自我改进
+                                         threshold /ˈθreʃ.hoʊld/ 门槛；阈值
+                                         safeguard /ˈseɪf.ɡɑːrd/ 保障措施；防护
+                                         guardrail /ˈɡɑːrd.reɪl/ 护栏；防护机制
+                                         retire /rɪˈtaɪər/ 退役；停用
+                                         deprecate /ˈdep.rə.keɪt/ 弃用；逐步淘汰
+                                         divert /daɪˈvɜːrt/ 转运；转移
+                                         compliance /kəmˈplaɪ.əns/ 合规；遵守]]></description>
+                                         <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP61.mp3" length="3618316" type="audio/mpeg" />
+                                         <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP61.txt" type="text/plain" />
+                                         <guid isPermaLink="false">ai-in-english-ep61</guid>
+                                         <pubDate>Tue, 01 Dec 2026 07:30:00 +0800</pubDate>
+                                         <itunes:duration>226</itunes:duration>
+                                         <itunes:episode>61</itunes:episode>
+                                         <itunes:episodeType>full</itunes:episodeType>
+                                         <itunes:explicit>no</itunes:explicit>
+                                         </item>
+<item>
 <title>AI in English, Ep.60: Nvidia Halts Chip Shipments, Anthropic Rebounds, and SAP Weighs Big Cuts</title>
 <description><![CDATA[英伟达对东南亚四国断供 AI 服务器、Anthropic 股价反弹回 IPO 发行价之上、SAP 考虑裁员一万人。
 
