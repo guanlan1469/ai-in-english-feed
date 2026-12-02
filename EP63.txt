@@ -1,0 +1,20 @@
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Thursday, December third. Today, Amazon gives away the keys to its biggest model yet, Anthropic takes the Pentagon to court, and DeepMind predicts how cancer cells react to treatment.
+Alex: Story one: Amazon just did something it has never done before — it released a frontier AI model you can download and run yourself.
+Jordan: At its re:Invent conference in Las Vegas on Tuesday, Amazon unveiled Ergo, its first open-weights model. It is a mixture-of-experts system with one point one trillion parameters in total — though only fifty-five billion switch on for any single token.
+Alex: It is built for software engineering and long, multi-step agent work.
+Jordan: On Amazon Bedrock, it runs at more than four hundred tokens a second, and it costs one dollar per million input tokens and three dollars per million output tokens.
+Alex: Amazon says Ergo ranks first among American open-weights models on all seven coding benchmarks it reports — but those are Amazon's own numbers, and even Amazon admits it is not quite as good as the latest closed models.
+Jordan: The bigger point is the shift. Until now, Amazon sold you AI through an API. Now the weights are on Hugging Face, free to download, fine-tune, and build into commercial products.
+Alex: Story two: Anthropic is suing the Pentagon.
+Jordan: On Tuesday, a Pentagon designation took effect, labelling Anthropic a supply-chain risk and limiting its work with military contractors. Anthropic says negotiations broke down, so it sued the Department of Defense, asking a court to let it keep serving its military partners while the case goes on.
+Alex: Hours later, more than thirty researchers from OpenAI and Google — including DeepMind's chief scientist, Jeff Dean — filed a friend-of-the-court brief in their personal capacity. Their argument: Anthropic's red lines — no mass domestic surveillance, no autonomous lethal weapons — are the safeguards that prevent catastrophic misuse, and blacklisting one lab chills open debate across the industry.
+Jordan: Sam Altman weighed in publicly, calling enforcement very bad for the industry and the country. Meanwhile, OpenAI signed its own military contract as Anthropic's relationship with the Pentagon soured.
+Alex: One lab is now fighting the government in court over where its models can and cannot go — and the outcome could reshape how every frontier lab works with the military.
+Jordan: Story three: from the courtroom to the cancer lab — DeepMind just open-sourced a model that predicts how human cells respond to treatment.
+Alex: It is called CellGemma, built on the Gemma 4 architecture and trained on more than five hundred and sixty-four million cell states — drugs, cytokines, CRISPR edits, and real treatments from patient tumor data.
+Jordan: With the University of Pennsylvania, researchers ran over a million virtual simulations across twenty thousand genes and fifteen thousand small molecules. The model's shortlist made resistant thyroid cancer cells more sensitive to CAR-T immunotherapy — confirmed in the real world.
+Alex: The weights are Apache 2.0, and the whole thing runs on a single modern workstation GPU. No supercomputer required.
+Jordan: OpenAI gated its cyber models behind a vetting program the same day DeepMind published these weights — two very different answers to the same question: who gets the powerful stuff?
+Alex: So today: Amazon hands out the keys to a trillion-parameter model, Anthropic goes to court over its military red lines, and DeepMind's open model helps hunt for cancer treatments.
+Jordan: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
