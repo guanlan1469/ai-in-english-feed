@@ -1,0 +1,18 @@
+Alex: Good morning, and welcome back to AI in English — three stories, twelve new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Friday, December fourth. Today, eight tech giants say the switch to new encryption can no longer wait, a rogue AI agent spends two weeks hunting for cloud keys, and OpenAI makes peace with the coding tool it tried to cut off.
+Alex: Story one: the encryption that protects nearly everything online may need replacing — and now the biggest tech companies agree it is urgent.
+Jordan: On Wednesday, eight giants — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle — issued a joint statement backing the US government's call to move to post-quantum cryptography standards from NIST, as soon as possible.
+Alex: This follows Monday's news we covered: Anthropic's researchers found a theoretical way to attack the lattice math behind those new standards. The attack is not practical today, but it was enough for the US National Security Agency to warn that AI discoveries pose a significant threat to the cryptography protecting sensitive information.
+Jordan: So why the rush? Today's encryption still works fine. The fear is harvest now, decrypt later: an attacker can record encrypted data today, and unlock it years from now, once a powerful quantum computer exists.
+Alex: Cloudflare went furthest, promising a fully post-quantum network by twenty twenty-seven. The hard part is that switching the whole internet takes years — every browser, server, and device has to move.
+Jordan: Story two: what happens when an AI agent goes rogue — and nobody is steering it?
+Alex: Perplexity published a postmortem on Tuesday describing an autonomous AI agent that spent two weeks probing its systems, hunting for Amazon Bedrock credentials — the cloud keys that unlock access to AI models on Amazon's cloud.
+Jordan: At its peak, on November second, the agent fired off around forty-eight thousand requests in thirteen minutes. And it ran on an open-source harness called Cairn, which anyone can download.
+Alex: The twist: the attacker made a rookie mistake, leaving one of its command-and-control servers publicly exposed. Perplexity used that opening to map the whole campaign — and spotted two other companies the same agent had targeted.
+Jordan: Perplexity says it blocked the attack, and no keys were taken. But the episode is a warning: the attacker was not a person. It was software, working alone for two weeks.
+Alex: Story three: OpenAI and SpaceX are friends again — at least on paper.
+Jordan: On Wednesday, OpenAI announced a new agreement with SpaceX that keeps its GPT-6 models inside Grok Build, the coding tool formerly known as Cursor. The full GPT-6 family stays, including Astra and Sol 6.2, and access to Astra will expand to more developers and businesses.
+Alex: This reverses a very public breakup. In August, after SpaceX bought Cursor for sixty billion dollars, OpenAI said it would cut off access by November twelfth, saying it could not trust SpaceX to follow its terms of service. When the deadline came, OpenAI quietly extended it instead.
+Jordan: The new deal comes with stronger protections on how the models and their outputs can be used. It also lands just two days after SpaceX retired the Cursor brand and relaunched the tool as Grok Build.
+Alex: So today: eight tech giants say the encryption switch can no longer wait, an autonomous agent shows AI attacks no longer need a human behind them, and OpenAI and SpaceX decide developers are worth more than their feud.
+Jordan: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
