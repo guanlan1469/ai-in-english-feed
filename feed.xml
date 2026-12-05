@@ -24,6 +24,53 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                    <item>
+                                          <title>AI in English, Ep.66: Safety Deadlines, TSMC's 365 Billion Bet, and AI That Proves Math</title>
+                                          <description><![CDATA[白宫给六家 AI 实验室下安全期限，台积电再投 1000 亿美元建厂，OpenAI 的数学手稿声称证否四维庞加莱猜想。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Sunday, December sixth. Today, the White House hands six AI labs a pair of safety deadlines, TSMC bets another hundred billion dollars on Arizona, and an AI model quietly solves a math problem nobody noticed — not even its own creators.
+Alex: Story one: safety rules for the biggest AI labs are arriving as deadlines, not laws.
+Jordan: Semafor reports that the White House AI task force, led by Jay Clayton, met with OpenAI, Anthropic, Google, Meta, Nvidia, and SpaceX on Thursday. The labs have until December thirty-first to hire outside safety auditors and set up internal safety teams.
+Alex: And there is a second date: by January thirty-first, each lab must form an independent committee to check whether it is actually keeping its safety promises.
+Jordan: An auditor is an outside expert who checks the books — here, they would check whether a lab's safety claims hold up in practice. The catch is that all of this sits under a voluntary pact, and there is no clear penalty for missing a date. Still, it is the first time the government has put real dates on frontier AI safety — and enterprise buyers will likely start asking vendors about these commitments in security questionnaires.
+Alex: Story two: TSMC is doubling down on American chips, with another hundred billion dollars.
+Jordan: At the groundbreaking for its fifth Arizona factory in Phoenix on Friday, TSMC chairman and CEO C. C. Wei committed another one hundred billion dollars to the United States, on top of the two hundred and sixty-five billion already planned. The total Arizona spend now stands at three hundred and sixty-five billion dollars.
+Alex: That makes Arizona one of the largest chipmaking investments in American history, and it comes as Washington tightens export controls on advanced chips. The bet is simple: build the most advanced chips at home, instead of shipping them across the Pacific.
+Jordan: The timing is no accident. Demand for AI chips keeps climbing, and every frontier lab in story one needs more of them. TSMC's fabs are where most of those chips are born. The Arizona site already employs thousands of workers, and each new fab brings more high-paying manufacturing jobs to the desert.
+Alex: Story three: AI is now writing math papers — and hiding breakthroughs inside them.
+Jordan: On Thursday, OpenAI posted a one-hundred-and-seventy-seven-page manuscript to its public math GitHub repo, claiming to disprove the smooth four-dimensional Poincaré conjecture — a famous open problem about the shape of four-dimensional space. The paper is signed only "OpenAI", and it is one of six manuscripts the lab dropped at once.
+Alex: The key word is "claiming". The proof still awaits independent verification, and a claim this big usually takes mathematicians months to check. Until then, it is a bold announcement, not a settled result.
+Jordan: But here is the stranger part. In a separate paper, an unreleased OpenAI model wrote a proof about matrix multiplication — and buried inside it was the solution to a 1970s open problem about circuit lower bounds. Nobody at OpenAI noticed. Two outside researchers, Amir Zamir of Tel Aviv and Ryan Williams of MIT, spotted it after publication, according to New Scientist.
+Alex: And it is not the only math news this week. DeepMind said agents built on an internal version of Gemini helped prove part of a prediction from nineteen eighty-four about how often certain number patterns appear — though that proof has not been peer reviewed either.
+Alex: So the model solved a problem that had stood for fifty years, and it did not even know it had done it. That says something about where AI research is heading: the machines are starting to do math faster than humans can check it.
+Jordan: So today: six AI labs face their first safety deadlines, TSMC puts three hundred and sixty-five billion dollars into Arizona, and AI proves math — sometimes without telling anyone.
+Alex: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
+
+【生词表】
+deadline /ˈdedlaɪn/ 截止期限
+auditor /ˈɔːdɪtər/ 审计员
+voluntary /ˈvɑːləntɛri/ 自愿的
+pact /pækt/ 协议；公约
+groundbreaking /ˈɡraʊndbreɪkɪŋ/ 奠基仪式；开创性的
+conjecture /kənˈdʒɛktʃər/ 猜想；推测
+manuscript /ˈmænjəskrɪpt/ 手稿；原稿
+verification /ˌvɛrɪfɪˈkeɪʃən/ 验证；核实
+peer review /pɪr rɪˈvjuː/ 同行评审
+spot /spɑːt/ 发现；察觉]]></description>
+                                          <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP66.mp3" length="4498538" type="audio/mpeg" />
+                                          <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP66.txt" type="text/plain" />
+                                          <guid isPermaLink="false">ai-in-english-ep66</guid>
+                                          <pubDate>Sun, 06 Dec 2026 07:30:00 +0800</pubDate>
+                                          <itunes:duration>281</itunes:duration>
+                                          <itunes:episode>66</itunes:episode>
+                                          <itunes:episodeType>full</itunes:episodeType>
+                                          <itunes:explicit>no</itunes:explicit>
+                                          
+                                          </item>
+
+<item>
                                           <title>AI in English, Ep.65: OpenAI Misses Its Revenue Target, Cognition Hits $78 Billion, and Mistral Models Car Crashes</title>
                                           <description><![CDATA[OpenAI 营收未达目标，Cognition 估值 780 亿美元，Mistral 的 AI 学会预测车祸。
 
