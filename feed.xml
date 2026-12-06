@@ -23,7 +23,54 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-                                                                                                                                                                   <item>
+                                                                                                                                                                                                             <item>
+                                            <title>AI in English, Ep.67: Crypto Cracks, Eclipse Agents, and Fake AI Doctors</title>
+                                            <description><![CDATA[AI 在互联网加密中发现裂缝，谷歌 Antigravity 进驻 Eclipse，巴西法院就假 AI 医生罚谷歌 35 万美元。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Monday, December seventh. Today, OpenAI and Anthropic say AI itself found cracks in the math that protects the internet, Google takes its coding agent into Eclipse, and a court in Brazil puts a price on fake AI doctors.
+Alex: Story one: the encryption scare now has a cause — and the cause is AI.
+Jordan: On Friday, Anthropic and OpenAI published a rare joint statement. Researchers at both labs, while testing unreleased models, separately found weaknesses in the mathematics behind widely used internet cryptography. In plain terms, the math that keeps your messages, passwords, and bank logins safe has cracks in it — and AI helped find them.
+Alex: Both companies stressed that this is not an immediate threat to the public, and they reported the findings to the United States government. They also declined to publish their methods or say exactly which systems are affected.
+Jordan: What they did say is what happens next. Both labs are speeding up their move to post-quantum cryptography — new encryption designed to survive powerful computers, including quantum machines — and they aim to finish the migration in the first half of twenty twenty-seven.
+Alex: This explains the rush we covered last week, when eight tech giants urged the whole industry to move to quantum-safe encryption. Now we know part of the reason: the labs' own models were already poking holes in the old math.
+Jordan: The uncomfortable question is what else these models can find. If AI can spot flaws in cryptography, it can probably spot flaws in other critical systems too. The labs call this responsible disclosure.
+Alex: Story two: Google's AI coding agent is moving into Eclipse.
+Jordan: Google announced on Wednesday that Antigravity, its agent-based coding tool powered by Gemini, is now available as an extension for the Eclipse IDE, through the Eclipse Marketplace. Developers can hand off complex coding tasks to AI agents without leaving the environment they already work in.
+Alex: Eclipse is one of the oldest names in programming tools — a free, open-source IDE that has been around for more than twenty years, still widely used in big companies, especially for Java. That is exactly the audience Google wants: enterprise developers with huge, old codebases.
+Jordan: The idea is simple. Instead of asking a chatbot for a snippet of code, you give an agent a goal — fix this bug, add this feature, refactor this module — and it works through the steps, running tests and reading files along the way. Google says the agent can handle multi-step tasks inside the editor.
+Alex: It is also a land grab. Every coding assistant wants to live where developers already spend their day. GitHub Copilot has VS Code, Claude Code has the terminal, and now Antigravity wants Eclipse.
+Jordan: Story three: in Brazil, fake AI doctors just cost Google real money.
+Alex: A court in São Paulo has ordered Google to pay two million reais — about three hundred and fifty thousand dollars — in collective damages, and to shut down fourteen YouTube addresses that were still showing AI-generated doctors promoting miracle cures to older viewers.
+Jordan: The case started with Brazil's health ministry. Between January and July, its fact-checking program found ninety-seven profiles using human-looking avatars posing as doctors, with invented titles and decades of supposed clinical experience. One video alone drew nearly three hundred thousand views.
+Alex: Google told the court it had already removed ninety-four of one hundred and eight flagged addresses, and that the remaining fourteen were demonetized and labeled as AI-generated. The judge said that was not enough — and also ordered Google to suspend copycat channels that reuse the same fake names and faces once they are formally reported.
+Jordan: The ruling, signed on November twenty-fifth and made public this week, can be appealed. But the message is clear: labeling a fake doctor as AI does not make it harmless, and platforms can be held responsible for what they keep showing people.
+Alex: So today: AI found cracks in internet encryption, Google's coding agent moves into Eclipse, and a Brazilian court fines Google over fake AI doctors.
+Jordan: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
+
+【生词表】
+cryptography /krɪpˈtɑːɡrəfi/ 密码学
+flaw /flɔː/ 裂缝；缺陷
+disclosure /dɪˈskloʊʒər/ 披露
+migrate /ˈmaɪɡreɪt/ 迁移
+delegate /ˈdelɪɡeɪt/ 委派；移交
+refactor /riːˈfæktər/ 重构（代码）
+codebase /ˈkoʊdbeɪs/ 代码库
+avatar /ˈævətɑːr/ 虚拟形象；化身
+demonetize /diːˈmɑːnɪtaɪz/ 取消变现
+impersonate /ɪmˈpɜːrsəneɪt/ 冒充]]></description>
+                                            <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP67.mp3" length="4779825" type="audio/mpeg" />
+                                            <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP67.txt" type="text/plain" />
+                                            <guid isPermaLink="false">ai-in-english-ep67</guid>
+                                            <pubDate>Mon, 07 Dec 2026 07:30:00 +0800</pubDate>
+                                            <itunes:duration>298</itunes:duration>
+                                            <itunes:episode>67</itunes:episode>
+                                            <itunes:episodeType>full</itunes:episodeType>
+                                            <itunes:explicit>no</itunes:explicit>
+                                          </item>
+<item>
                                           <title>AI in English, Ep.66: Safety Deadlines, TSMC's 365 Billion Bet, and AI That Proves Math</title>
                                           <description><![CDATA[白宫给六家 AI 实验室下安全期限，台积电再投 1000 亿美元建厂，OpenAI 的数学手稿声称证否四维庞加莱猜想。
 
