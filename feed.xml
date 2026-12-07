@@ -23,7 +23,51 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-                                                                                                                                                                                                             <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                            <title>AI in English, Ep.68: The NSA Freezes AI Crypto Research, Agents Learn to Talk, and a Call for a Global Pause</title>
+                                            <description><![CDATA[NSA 要求三大实验室冻结 AI 加密研究，英伟达、OpenAI、微软组建智能体互操作联盟，Anthropic 老板称愿支持全球暂停 AI。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Tuesday, December eighth. Today, the NSA asks the biggest AI labs to stop hunting for cracks in encryption, Nvidia, OpenAI and Microsoft team up to make AI agents talk to each other, and Anthropic's boss says he would back a global AI pause — if China joins in.
+Alex: Story one: the spy agency versus the AI labs — over the math that protects the internet.
+Jordan: Reuters reports that the United States National Security Agency — the NSA — has asked Google, OpenAI and Anthropic to freeze their research into using AI to find weaknesses in encryption. All three labs agreed. Anthropic has kept its work on ice since October, Google stopped in November, and OpenAI's pause was first reported at the end of November.
+Alex: This follows the joint statement from OpenAI and Anthropic last week. While testing unreleased models, researchers at both labs separately found weaknesses in the mathematics behind widely used internet cryptography. The NSA warned on December second that frontier AI companies had reported findings affecting some cryptographic systems in use.
+Jordan: Now the agency is weighing broader curbs — possibly including mandatory security clearances for researchers doing AI-powered cryptography work. The worry is clear: if AI can break the codes that protect messages, payments and government secrets, that knowledge is too powerful to leave in the open.
+Alex: The labs say they support moving faster to post-quantum encryption — new standards designed to survive powerful computers. But the pause raises a hard question: who gets to study the weaknesses in our digital locks — and who decides?
+Jordan: Story two: the AI agents are learning to talk to each other.
+Alex: Nvidia, Microsoft and OpenAI are forming a consortium to make AI agents interoperable, Bloomberg reported on Monday. Productivity startup Notion is part of the group too. The goal is to expand support for standards that let data and context move between different agents.
+Jordan: Right now, agents mostly work in isolation. Your coding agent does not talk to your calendar agent, and neither talks to your research agent. Standards like Anthropic's Model Context Protocol — MCP — and Google's Agent to Agent protocol — A2A — are trying to fix that, but the field is still fragmented.
+Alex: The companies have sent a letter inviting others to join, though software makers can improve compatibility through an API without joining. It is a sign of how fast the agent race is moving: the fight is no longer just about who has the smartest model, but about whose agents can work together.
+Jordan: Story three: Anthropic's chief executive says he would support a global pause on AI development — with one big condition.
+Alex: Dario Amodei said on Sunday that the world should aim for a truly global, verifiable pause in AI development — if China takes part. He added that Anthropic should not pause alone, and neither should the American AI industry.
+Jordan: Amodei also said the chances of such a global deal happening are very low. The idea drew a mixed reaction: Anthropic's shares dipped around three percent in overnight trading, and President Trump has repeatedly rejected wide international governance of AI, warning it could hold the United States back in the race with China.
+Alex: The backdrop is a growing chorus of warnings. A leading Anthropic investor, Jaan Tallinn, has called for global regulation and a moratorium on training ever more capable models, warning that uncontrolled development could pose an existential threat. For now, though, the pause remains an idea — not a plan.
+Jordan: So today: the NSA freezes AI crypto research, the biggest names in tech team up to connect their agents, and Anthropic's boss floats a global pause.
+Alex: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
+
+【生词表】
+freeze /friːz/ 冻结；暂停
+cryptography /krɪpˈtɑːɡrəfi/ 密码学
+clearance /ˈklɪrəns/ （安全）审查许可
+consortium /kənˈsɔːrtiəm/ 联盟；财团
+interoperable /ˌɪntərˈɑːpərəbəl/ 可互操作的
+fragmented /ˈfræɡmentɪd/ 分散的；碎片化的
+verifiable /ˈverɪfaɪəbəl/ 可验证的
+moratorium /ˌmɔːrəˈtɔːriəm/ 暂停；中止
+existential /ˌeɡzɪˈstenʃəl/ 生存攸关的
+chorus /ˈkɔːrəs/ 齐声；一片（呼声）]]></description>
+                                            <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP68.mp3" length="4459250" type="audio/mpeg" />
+                                            <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP68.txt" type="text/plain" />
+                                            <guid isPermaLink="false">ai-in-english-ep68</guid>
+                                            <pubDate>Tue, 08 Dec 2026 07:30:00 +0800</pubDate>
+                                            <itunes:duration>278</itunes:duration>
+                                            <itunes:episode>68</itunes:episode>
+                                            <itunes:episodeType>full</itunes:episodeType>
+                                            <itunes:explicit>no</itunes:explicit>
+                                          </item>
+<item>
                                             <title>AI in English, Ep.67: Crypto Cracks, Eclipse Agents, and Fake AI Doctors</title>
                                             <description><![CDATA[AI 在互联网加密中发现裂缝，谷歌 Antigravity 进驻 Eclipse，巴西法院就假 AI 医生罚谷歌 35 万美元。
 
