@@ -23,7 +23,53 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                          <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                            <title>AI in English, Ep.69: The Times Sues Grok, Nano Banana 3 Goes Global, and Nvidia's Chip Case Widens</title>
+                                            <description><![CDATA[《纽约时报》起诉 Grok 母公司 SpaceXAI 侵权，谷歌把 Nano Banana 3 放进搜索框，英伟达芯片转移案扩大、股价跌 6%。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English — three stories, ten new words, and your daily dose of AI news in plain English. I'm Alex.
+Jordan: And I'm Jordan. It's Wednesday, December ninth. Today, the New York Times takes Grok's maker to court, Google puts its newest image model right inside the search box, and Nvidia's chip smuggling case gets bigger — while its shares take a hit.
+Alex: Story one: the newspaper versus the chatbot.
+Jordan: The New York Times filed a lawsuit against SpaceXAI on Monday evening, alleging that the Grok chatbot was trained on the newspaper's copyrighted work. The case was filed in federal court in San Francisco.
+Alex: The lawsuit puts it bluntly: "The existence of generative AI technology and independent journalism are not mutually exclusive." In other words, Grok's ability to answer news questions depends on journalism that real people were paid to report.
+Jordan: This is the Times' fourth case of this kind, after OpenAI, Microsoft and Perplexity. SpaceXAI has not responded yet. And the stakes are high for the whole industry: Anthropic was ordered to pay one point five billion dollars in a copyright settlement this year, after it trained on books taken from pirate libraries — even though the judge ruled the training itself was fair use.
+Alex: A new Pew survey adds context: fifteen percent of Americans now get news from AI chatbots at least sometimes, up from nine percent last year. Only one percent call a chatbot their preferred news source — but the habit is forming fast, and publishers want to be paid for the work that feeds it.
+Jordan: Story two: Google's Nano Banana 3 is now in front of everyone.
+Alex: Google rolled out Nano Banana 3 globally in Search on Tuesday, for signed-in users eighteen and older in supported AI Mode markets. The new image model is better at following instructions, keeping a character looking the same across edits, and getting real-world details right.
+Jordan: The headline features are practical ones: transparent backgrounds, and layer-based editing, so you can change one object in a picture without touching the rest. It can produce up to four images per prompt, and Google kept API pricing level with Nano Banana 2.1.
+Alex: The notable part is not just the model — it is the distribution. An image editor now lives inside the search box, reaching people who have never opened a design tool. AI image editing is moving from a specialist app to something you do while searching.
+Jordan: Story three: Nvidia's chip diversion case widens, and its paperwork problem hits the share price.
+Alex: Federal prosecutors in New York unsealed an indictment charging three men with diverting Nvidia GPUs to China, and added Megaspeed's chief executive, Shuwei Shao, to the case. Prosecutors allege two point five billion dollars' worth of Nvidia-powered servers were diverted to China on Megaspeed's behalf.
+Jordan: The New York Times reported that American officials believe several current and former Megaspeed executives kept contact with China's Ministry of State Security — some possibly as its assets. What started as a smuggling story is now being described as an alleged state-linked distribution channel.
+Alex: And Nvidia has a second headache. The company delayed its quarterly filing, and shares fell six percent on Monday. Its finance team expects to file on December ninth, but a late financial report from the most important company in the AI trade is a trust problem before it is an accounting one.
+Jordan: So today: the Times sues Grok's maker over copyright, Google puts Nano Banana 3 in the search box, and Nvidia faces a widening chip case and a six percent drop.
+Alex: That's all for today. Thanks for listening, and we'll see you tomorrow with three more stories. Bye for now.
+
+【生词表】
+lawsuit /ˈlɔːsuːt/ 诉讼
+copyright /ˈkɑːpiraɪt/ 版权
+allege /əˈledʒ/ 指控；声称
+mutually exclusive /ˈmjuːtʃuəli ɪkˈskluːsɪv/ 互斥的；不能并存的
+transparent /trænsˈpærənt/ 透明的
+layer /ˈleɪər/ 图层
+non-destructive /ˌnɑːndɪˈstrʌktɪv/ 非破坏性的
+divert /daɪˈvɜːrt/ 转移；转运
+indictment /ɪnˈdaɪtmənt/ 起诉书
+postpone /poʊstˈpoʊn/ 推迟
+filing /ˈfaɪlɪŋ/ （提交给监管机构的）文件
+prosecutor /ˈprɑːsɪkjuːtər/ 检察官]]></description>
+                                            <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP69.mp3" length="4091446" type="audio/mpeg" />
+                                            <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP69.txt" type="text/plain" />
+                                            <guid isPermaLink="false">ai-in-english-ep69</guid>
+                                            <pubDate>Wed, 09 Dec 2026 07:30:00 +0800</pubDate>
+                                            <itunes:duration>255</itunes:duration>
+                                            <itunes:episode>69</itunes:episode>
+                                            <itunes:episodeType>full</itunes:episodeType>
+                                            <itunes:explicit>no</itunes:explicit>
+                                          </item>
+<item>
                                             <title>AI in English, Ep.68: The NSA Freezes AI Crypto Research, Agents Learn to Talk, and a Call for a Global Pause</title>
                                             <description><![CDATA[NSA 要求三大实验室冻结 AI 加密研究，英伟达、OpenAI、微软组建智能体互操作联盟，Anthropic 老板称愿支持全球暂停 AI。
 
