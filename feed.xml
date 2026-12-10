@@ -24,6 +24,50 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 <item>
+                                            <title>AI in English, Ep.71: The Price of One Chat, a Pause on Data Centers, and Anthropic's LibGen Case</title>
+                                            <description><![CDATA[OpenAI 公布一次 ChatGPT 提问的水电成本，参议员霍利提议暂停新建大型 AI 数据中心一年，音乐出版商称 Anthropic 首席执行官承认批准种子下载 LibGen。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today, and they all come back to one question. Who pays for AI?
+Jordan: Let's start with power, because OpenAI has finally put a number on it. On December ninth, the company published its own measurement of what one ChatGPT question costs.
+Alex: The headline number is small. A typical query, the median one, used zero point three three watt hours of electricity in July twenty twenty-six, about as much as a television running for fifteen seconds. The water number is even smaller, zero point zero zero two milliliters inside the data center, about the volume of a sesame seed.
+Jordan: But those are medians, not averages. The average query used two point nine watt hours, almost nine times the median, because a few long, heavy queries pull the average way up. Quote only the median, and you miss the real cost of the hard questions.
+Alex: OpenAI is also open about the limits. The study sampled zero point one percent of ChatGPT and Codex traffic from July, covering just over a quarter of its inference capacity. It leaves out training and API traffic, and the water used to generate the electricity is counted only for US sites, where it lifts the median query's water footprint to zero point nine one milliliters.
+Jordan: Still, it is the first time a big AI company has measured itself this carefully and published the method. Now, from one query to the buildings that answer it, because in Washington, a senator wants to hit pause on the whole buildout.
+Alex: Senator Josh Hawley, a Republican from Missouri, introduced a bill on December ninth called the Moratorium on AI Data Centers Act. It would stop construction and upgrades of AI data centers of twenty megawatts or more for one year.
+Jordan: But the pause is not absolute. A project can go ahead if it meets five conditions. The data center must pay its own utility costs, so local families do not see higher bills. If land is taken by eminent domain, owners get one hundred fifty percent of fair market value. The project must hold community hearings, disclose every tax break and subsidy, and use no non-disclosure agreements.
+Alex: Hawley said American families bear the burden of high utility bills while data centers go up in their towns. He is the first Republican senator to call for a moratorium like this, but the bill is unlikely to pass this year. It would need sixty votes in the Senate, and other Republicans have not voiced support.
+Jordan: So it is a signal more than a law, at least for now, that the data center debate is becoming a kitchen table issue, about electricity bills, not just chips. And our third story is a different kind of bill, a legal one, for Anthropic.
+Alex: On December fourth, music publishers filed a new complaint against Anthropic in federal court in California. Universal Music Publishing, Concord, and ABKCO say chief executive Dario Amodei personally approved getting the pirate library LibGen by torrenting.
+Jordan: The claim rests on written answers from November second, in which Amodei and co-founder Benjamin Mann both confirmed that Amodei had discussed obtaining LibGen by torrenting with Mann, and approved it. The publishers use that admission to try to bring Amodei back into the case as a personal defendant, after a judge dismissed the claim against him on November fourth but gave them a chance to amend.
+Alex: The damages math is striking. The torrenting claims cover seven hundred fourteen works, including Sweet Caroline and Eye of the Tiger. Copyright law allows up to one hundred fifty thousand dollars per work for willful infringement, which puts the total above one hundred seven million dollars. But remember, these are allegations. No court has found them true, and Anthropic has until January eleventh to respond.
+Jordan: The publishers say the torrenting happened while Amodei and Mann worked at OpenAI in twenty nineteen and twenty twenty, from the same shadow library at the center of Anthropic's one point five billion dollar settlement with authors earlier this year.
+Alex: So, three stories, one thread. OpenAI measures the cost of a question. A senator tries to pause the buildings that answer it. And Anthropic faces a court case about how the training data got there. If one number sticks with you, make it the gap between the median and the average, zero point three three versus two point nine. The typical question is cheap. The hard ones are not. See you tomorrow.
+
+【生词表】
+median /ˈmiːdiən/ 中位数
+footprint /ˈfʊtprɪnt/ 足迹；消耗量
+sesame seed /ˈsesəmi siːd/ 芝麻粒
+moratorium /ˌmɔːrəˈtɔːriəm/ 暂停令
+eminent domain /ˈemɪnənt doʊˈmeɪn/ 征用权
+ratepayer /ˈreɪtˌpeɪər/ 缴费用户
+disclosure /dɪˈskloʊʒər/ 披露
+torrent /ˈtɔːrənt/ 种子下载；洪流
+infringement /ɪnˈfrɪndʒmənt/ 侵权
+statutory damages /ˈstætʃətɔːri ˈdæmɪdʒɪz/ 法定赔偿
+allegation /ˌæləˈɡeɪʃən/ 指控（未经证实）
+amend /əˈmend/ 修改（诉状等）]]></description>
+                                            <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP71.mp3" length="4798633" type="audio/mpeg" />
+                                            <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP71.txt" type="text/plain" />
+                                            <guid isPermaLink="false">ai-in-english-ep71</guid>
+                                            <pubDate>Fri, 11 Dec 2026 07:30:00 +0800</pubDate>
+                                            <itunes:duration>300</itunes:duration>
+                                            <itunes:episode>71</itunes:episode>
+                                            <itunes:episodeType>full</itunes:episodeType>
+                                            <itunes:explicit>no</itunes:explicit>
+                                          </item>
+                                          <item>
                                             <title>AI in English, Ep.70: Gemini Agent Goes Global, Claude Spots a Dwarf Planet, and a Model That Thinks About Training</title>
                                             <description><![CDATA[谷歌 Gemini 智能体全球推广、可运行竞争对手模型，Claude 不到五小时发现矮行星候选体，OpenAI 模型思考自身训练。
 
