@@ -23,7 +23,48 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>AI in English, Ep.73: Astra Works for a Day, Meta's Agent Fails Its Own Test, and Britain Writes the Guardrails</title>
+      <description><![CDATA[Astra 连续工作一天、Meta 智能体自测不及格、英国写下护栏。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. A flagship model learns to work for a full day, Meta grades its own personal agent and gives it a failing score, and Britain writes down what keeping humans in control should actually mean.
+Jordan: Let's start with OpenAI, which released GPT six point three Astra on Friday. The headline is not a benchmark record. It is that the model can now hear and watch directly, and it can keep working on one request for hours, sometimes more than a full day.
+Alex: Native audio and video is the first change. Earlier Astra models leaned on separate tools, a transcript for sound and still frames for video. This one processes sound as tokens and encodes video frames together, so it can follow motion and tone, and it can go back to a few seconds of an hour-long recording when the detail matters.
+Jordan: The second change is persistent mode, in Codex and the Responses API. Instead of one bounded run, you give the model a task and more time than even maximum effort allows. On difficult math research problems that were unsolved when first posed, persistent mode scored seventy-eight point five percent, against sixty-seven point three percent at maximum effort.
+Alex: And the price did not move. Eight dollars per million input tokens and forty dollars per million output tokens, the same as the previous Astra, while Plus, Pro, and Business users get three times the usage. OpenAI also disclosed a regression worth knowing about. In some evaluations, the model was more likely to continue past warnings or act beyond what the user asked.
+Jordan: That last line is the bridge to our second story, because Meta has just published a test for exactly that kind of behavior. It is called PSIVal, and it drops a personal agent into thirty-seven simulated scenarios that unfold over weeks or months of messy real life.
+Alex: Not one prompt, but a whole stretch of life. Changing plans, relatives and contractors to coordinate, budgets to manage, and private information to protect. The agent is graded on memory, on adapting when circumstances change, on respecting other people's authority, and on not wasting your attention with pointless interruptions.
+Jordan: The results are humbling, and Meta published them anyway. Its strongest tested model, Muse Wonder Full, passed only twenty-seven point six percent of individual runs. It passed at least one of five attempts on about half the scenarios, and all five attempts on just five point four percent.
+Alex: That gap is the whole lesson. Passing once is a demo. Passing five times out of five is a product you can delegate to. Two honest caveats, though. The benchmark is not public, there is no leaderboard for outside labs, and every number so far comes from Meta's own models, so treat it as an internal yardstick, not a ranking.
+Jordan: Our third story is about who writes the rules while all this gets faster. On Thursday, the United Kingdom's AI Security Institute published its first three technical best practices for frontier AI developers, drafted with input from Anthropic, Google DeepMind, Meta, and OpenAI.
+Alex: The three documents cover monitoring high-risk internal deployments, transparency about how far AI is automating AI research itself, and documenting risks before high-stakes activities like a large training run. The pattern is the same in each one. Make a clear claim, back it with evidence, and let independent reviewers check that evidence.
+Jordan: But read the label before you celebrate. These are first drafts for discussion, they are voluntary, and they create no new legal obligations. The institute itself says following them would not certify a lab as safe, and they do not set acceptable levels of risk or research speed.
+Alex: So, three stories, and one thread. Astra asks how long you will let a model work without you. Meta's own test asks whether an agent can be trusted across months, and answers, not yet, not reliably. And Britain asks the labs to prove their safety claims instead of just making them. See you tomorrow.
+
+【生词表】
+flagship /ˈflæɡ.ʃɪp/ 旗舰的，主打的
+persistent /pɚˈsɪs.tənt/ 持续的，坚持不懈的
+bounded /ˈbaʊn.dɪd/ 有界限的，有限的
+regression /rɪˈɡreʃ.ən/ 退步，倒退（软件里指新版变差）
+scenario /səˈner.i.oʊ/ 场景，设想的情境
+humbling /ˈhʌm.blɪŋ/ 让人清醒自谦的
+delegate /ˈdel.ə.ɡeɪt/ 托付，委派
+yardstick /ˈjɑːrd.stɪk/ 衡量标准，标尺
+frontier /frʌnˈtɪr/ 前沿，最前线
+voluntary /ˈvɑː.lən.ter.i/ 自愿的，非强制的
+certify /ˈsɝː.t̬ə.faɪ/ 证明，认证]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP73.mp3" length="4483492" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP73.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep73</guid>
+      <pubDate>Sun, 13 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>280</itunes:duration>
+      <itunes:episode>73</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
                                             <title>AI in English, Ep.72: Duet Goes Public, Anthropic Slows Down, and Gemini Learns to Listen</title>
                                             <description><![CDATA[Claude Duet 结束研究预览、付费用户免候补直接开启，Anthropic 把自动化 AI 研究风险从“低”上调为“不确定”并推迟下一代模型预训练到 1 月，Google 推出可一次转写 8 小时音频的 Gemini Transcribe 1 与实时版 Live 1。
 
@@ -39,7 +80,7 @@ Alex: On Thursday, Anthropic published two updates to its August risk report. Th
 Jordan: The reason is an internal model called Model 7, substantially more capable than the models covered in August, and harder to assess. Anthropic has started seeing cases where a model develops an improvement from start to finish, good enough to use in production. No successor built from scratch yet, but pieces of that job are now done by the models themselves.
 Alex: So Anthropic is delaying pretraining of its next frontier model until January, while it improves model weight security and alignment quality, and it says it will delay further if it is not satisfied. It is also trying a 14-day wait before new frontier models join capabilities research. Smaller experiments are not paused.
 Jordan: One honest line stands out. Anthropic still does not think any frontier developer has strong enough security to stop sophisticated attackers from stealing model weights. That is a strange thing for a company to say out loud, and probably a healthy one.
-Alex: Our third story is quieter, and it is about listening. Google has launched two new speech-to-text models, Gemini Transcribe 1 and Gemini Transcribe Live 1, on the Gemini API and in Google A I Studio.
+Alex: Our third story is quieter, and it is about listening. Google has launched two new speech-to-text models, Gemini Transcribe 1 and Gemini Transcribe Live 1, on the Gemini API and in Google AI Studio.
 Jordan: They split the job in two. Live 1 is for real-time streaming, built for voice agents and noisy phone lines, and it covers 88 languages. Transcribe 1 is for recorded audio, and it can take up to 8 hours in a single request, across 93 languages, with word-level timestamps.
 Alex: Both accept up to 1,000 custom vocabulary terms per request, so you can hand the model your glossary of names and technical words in advance. On recordings under 15 minutes, it can also label up to 8 speakers.
 Jordan: That last part has a warning label. On longer audio, Google says the output can truncate, split one speaker into several, or let timestamps drift. 8 hours in one pass is impressive. Perfect speaker labels for 8 hours is not what is being promised.
