@@ -23,6 +23,48 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI in English, Ep.76: Skydive Drives Your Mac, Anthropic Counts Its Agents, and Scientists Check the Work</title>
+      <description><![CDATA[OpenAI 的 Skydive 让 ChatGPT 实时操控 Mac，Anthropic 内部四万三千个智能体在干活，科学家每周省八小时却要花大块时间核查。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. OpenAI lets ChatGPT drive your Mac in real time, Anthropic counts forty-three thousand agents working inside its own walls, and scientists say AI saves them eight hours a week, then hands much of it back as checking.
+Jordan: Let's start with Skydive. On December fourteenth, OpenAI launched it inside the ChatGPT desktop app for Mac. Instead of taking one screenshot, acting, and taking another, Skydive watches a live video feed of your screen and listens to your voice as a continuous stream, so you can steer it by talking while it clicks, types, and moves between apps.
+Alex: The headline number is speed. OpenAI says Skydive responds to new information on screen seventeen times faster than its existing computer use at the default speed, and up to twenty-six times faster at the fastest speed. On a benchmark of desktop tasks, it finished in about two minutes per task, down from about eleven, at similar accuracy.
+Jordan: The catch is the allowance. Skydive draws on your existing ChatGPT and Codex limits, and OpenAI estimates that spending the whole weekly allowance on it buys about five hours a week on the hundred-dollar Pro plan. For now it is limited to Pro users outside the European Economic Area, the United Kingdom, and Switzerland, plus Business Premium users worldwide. Free and Plus users are not included yet.
+Alex: Our second story comes from Anthropic, which on December fifteenth published a report on how it uses agents internally. In October, about forty-three thousand Claude agents were running at any one time on its most-used internal platform, up from about thirty thousand in August. By comparison, the company had roughly five thousand three hundred employees, so about eight agents for every person.
+Jordan: And they increasingly work in groups. Seventy-two percent of those agents were working in teams of ten or more, up from just one percent in March, and agents now write more than ninety percent of the code merged into Anthropic's main codebase. The median researcher had about ten agents running at once at their daily peak.
+Alex: Anthropic itself adds the caveat. These are its own measurements, not independently audited, and the company warns that the sheer volume of messages and new code almost certainly overstates how much more productive the agents really are. Bigger agent teams, it found, mainly buy speed rather than better answers.
+Jordan: Our third story is about scientists. On December fifteenth, Google, Google DeepMind, and MIT FutureTech published a study built on more than one million scientific interactions with Gemini, one hundred and eighty-five thousand agentic workflows, and surveys of more than sixteen hundred scientists.
+Alex: Nearly four in five scientists who use AI say it saves them time, eight hours a week on average, and most say they reinvest that time in research. Two-thirds say they can now pursue questions that used to be impractical or impossible.
+Jordan: But the bottleneck has moved rather than disappeared. Half of the scientists spend more than a quarter of the time they saved verifying AI outputs. Thirty-seven percent report a growing backlog of untested hypotheses, and thirty-six percent say their main constraint is now downstream, in physical experiments, validation, and writing.
+Alex: Two caveats there as well. The eight hours are self-reported, not measured, and the usage data comes mostly from Google's own products, so it may flatter the tools being studied.
+Jordan: Put together, all three stories are about the same shift. The agents got fast, and now the scarce resource is everything around them: your weekly allowance, your attention, and the time it takes to check the work.
+Alex: That is today's episode. Skydive drives your Mac at seventeen times the speed, Anthropic runs eight agents for every employee, and scientists save eight hours a week, then spend a good chunk of it checking. See you tomorrow.
+
+【生词表】
+steer /stɪr/ 操控，引导
+benchmark /ˈbentʃ.mɑːrk/ 基准测试
+allowance /əˈlaʊ.əns/ 额度，限额
+median /ˈmiː.di.ən/ 中位数的
+caveat /ˈkæv.i.æt/ 注意事项，保留条件
+overstate /ˌoʊ.vɚˈsteɪt/ 夸大
+reinvest /ˌriː.ɪnˈvest/ 再投入
+bottleneck /ˈbɑː.təl.nek/ 瓶颈
+backlog /ˈbæk.lɔːɡ/ 积压待办
+hypothesis /haɪˈpɑː.θə.sɪs/ 假设
+downstream /ˌdaʊnˈstriːm/ 下游的
+flatter /ˈflæt.ɚ/ 美化，使显得更好]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP76.mp3" length="4279946" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP76.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep76</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>267</itunes:duration>
+      <itunes:episode>76</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <item>
       <title>AI in English, Ep.75: Anthropic Pauses Model 7, Wikipedia Pays Twice, and Texas Counts Empty Data Centers</title>
       <description><![CDATA[Anthropic 暂停 Model 7、维基硬件账单翻三倍、德州数据中心多无客户。
