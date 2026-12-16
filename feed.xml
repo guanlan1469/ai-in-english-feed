@@ -23,7 +23,47 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
+        <item>
+      <title>AI in English, Ep.77: Four States Sue Frontier AI, Google Gates Its Cyber Model, and Schools Get an Off Switch</title>
+      <description><![CDATA[四个州起诉要求叫停高风险 AI，Google 把 Gemini Titanium 限制在经过审查的防御方，学校和家长拿到 AI 关闭开关。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today, and all three are about who gets to say no. Four states sue to halt new frontier models, Google locks its strongest cyber model behind a vetting program, and parents and schools win the right to switch AI off in Search.
+Jordan: Let's start with the lawsuit. On December sixteenth, the attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX, and four Chinese labs in federal court in Rhode Island. They are asking the court to halt training and release of new high-risk AI until independent reviewers confirm it is reasonably safe.
+Alex: The demands go further than a pause. The states want company-funded monitors with access to systems and staff, public disclosure of safety incidents and near misses, and at least ten percent of computing power put into safety research. They also want limits on using AI to lead or replace humans in building these systems, and a bar on confidentiality agreements that keep whistleblowers quiet.
+Jordan: The legal framing is the striking part. The suit accuses the companies of negligence, creating a public nuisance, and carrying out an abnormally dangerous activity, and it compares advanced AI to nuclear weapons. The states say they are seeking no money and are not trying to restrict the AI apps people commonly use. Two of the attorneys general are Republicans and two are Democrats, and their joint line is simple: AI companies should not be their own safety inspectors.
+Alex: Our second story is Google DeepMind's Gemini Titanium, announced this week. It is a frontier model built specifically for cybersecurity, finding and fixing vulnerabilities. Google says that in testing it discovered and verified five times as many vulnerabilities in the Chrome codebase as competing models of the same tier, and that five researchers used it to find more than one hundred previously unknown critical vulnerabilities in open-source software within forty-eight hours.
+Jordan: But you probably cannot use it. Titanium is distributed through Fairwind Beacon, a new access layer that opens gradually to approved critical infrastructure operators, allied governments, authorized red teams, and vetted security research institutions. The idea is that defenders build capability before attackers can buy it. A model this good at finding holes is being treated as a controlled capability, not a product with a sign-up page.
+Alex: That creates an awkward asymmetry. Organizations outside the approved circles get the press release before they get the model. And the obvious question is whether vetted access can scale to the defenders who need it, without the capability leaking to the other side.
+Jordan: Our third story is also Google, at the other end of the same tension. Google agreed to pay one billion dollars to settle Federal Trade Commission claims that it deceptively rolled Gemini out to users under thirteen without parental consent. The settlement, filed in court on December sixteenth, is described as the largest children's privacy settlement of its kind to date.
+Alex: The remedies matter as much as the money. Parents and schools can switch to a plain web-search mode with no AI Overviews and no AI Mode, and parents can disable Gemini outright for their children. Features that shipped as always-on defaults become features families and educators can actually turn off.
+Jordan: Put the three stories together and a pattern emerges. A court is asked to pause the frontier, a lab gates its most dangerous tool, and a regulator prices what happens when AI reaches children by default. The argument is no longer only about how capable these systems are. It is about who holds the off switch, and who checks the work before release.
+Alex: That is today's episode. Four states sue to halt high-risk AI, Google gates Gemini Titanium to vetted defenders, and schools and parents get an off switch, at a cost of one billion dollars. See you tomorrow.
+
+【生词表】
+attorney general /əˈtɜːr.ni ˈdʒen.ər.əl/ 州总检察长
+halt /hɔːlt/ 叫停，停止
+frontier /frʌnˈtɪr/ 前沿的，最先进的
+disclosure /dɪˈskloʊ.ʒɚ/ 披露，公开
+whistleblower /ˈwɪs.əlˌbloʊ.ɚ/ 举报人，吹哨人
+negligence /ˈneɡ.lɪ.dʒəns/ 疏忽，过失
+nuisance /ˈnuː.səns/ 妨害，滋扰
+vulnerability /ˌvʌl.nɚ.əˈbɪl.ə.t̬i/ 漏洞，脆弱性
+vetted /ˈvet̬.ɪd/ 经过审查的
+asymmetry /eɪˈsɪm.ə.tri/ 不对称
+settlement /ˈset̬.əl.mənt/ 和解，和解协议
+consent /kənˈsent/ 同意，许可]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP77.mp3" length="4268661" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP77.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep77</guid>
+      <pubDate>Thu, 17 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>267</itunes:duration>
+      <itunes:episode>77</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
       <title>AI in English, Ep.76: Skydive Drives Your Mac, Anthropic Counts Its Agents, and Scientists Check the Work</title>
       <description><![CDATA[OpenAI 的 Skydive 让 ChatGPT 实时操控 Mac，Anthropic 内部四万三千个智能体在干活，科学家每周省八小时却要花大块时间核查。
 
