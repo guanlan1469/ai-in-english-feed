@@ -24,6 +24,46 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
+      <title>AI in English, Ep.79: Google Pays a Billion, Claude Guesses Biology, and a Robot Lasts Seven Minutes</title>
+      <description><![CDATA[Google 因默认开启儿童版 Gemini 同意支付 10 亿美元和解，Anthropic 发布 Claude 的 270 个生物学猜想并出资请外部实验室验证，Physical Intelligence 的机器人模型 Pi One 把任务时域推到近七分钟。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. Google agrees to pay a billion dollars over Gemini and children, Anthropic publishes two hundred seventy biology guesses from Claude, and a robot model learns to keep working for nearly seven minutes.
+Jordan: Start with Google. On December sixteenth, the Federal Trade Commission said Google had agreed to a record one billion dollar settlement. The agency alleged that Google switched Gemini on by default for children under thirteen, without clearly telling parents or getting their consent. It is the largest penalty the FTC has obtained under the children's online privacy rule.
+Alex: The details matter. According to the complaint, Google gave younger children a version built for teenagers, starting in May twenty twenty-five, even though people inside the company had pushed to wait for a version designed for that age group. The settlement still needs a judge's approval, and the money would go to the United States Treasury, not to families.
+Jordan: The more lasting change may be the off switch. Google would have to offer schools and parents a version of Search without AI Overviews, AI Mode, or Lens, delete children's Gemini data collected without consent, and let parents turn Gemini off. In other words, the remedy is not just a fine. It is a way to say no.
+Alex: Our second story is Anthropic asking outside scientists to check Claude's homework. On December seventeenth, it published Claude Conjectures, an open catalog of two hundred seventy candidate discoveries in biology. Teams of Claude agents searched public genome and protein data for about two months, and human scientists refined the strongest leads into the catalog.
+Jordan: A conjecture is not a discovery. It is a claim that still has to survive an experiment. Anthropic says four entries already have preliminary lab support, including a possible new family of enzymes that cut DNA, guided by RNA. Eighteen more are being tested, and the rest are open ideas.
+Alex: To get them tested, Anthropic is offering up to one hundred million dollars in grants. Each accepted project gets one hundred twenty thousand dollars in cash, plus one hundred thousand dollars in Claude credits, with one grant per conjecture. Labs must share their findings within six months, including results that prove the idea wrong. That last rule is the point: publishing failures is how a catalog of guesses becomes science.
+Jordan: Our third story is Physical Intelligence and its new robot model, called Pi One, released on December sixteenth. The company measures a physical task horizon: how long a task can be, timed against an expert human operator, while the model still completes at least half the steps. Pi One reached just under seven minutes, up from thirty-nine seconds for its predecessor eight months ago.
+Alex: The training is the interesting part. Instead of bolting robot control onto a language model at the end, Pi One learned from robot actions during pre-training, alongside images, video, and language. The company calls that action-native. Its evaluations covered more than three hundred instructions across more than ten thousand trials, in scenes the model had not trained on.
+Jordan: Two caveats before anyone orders a robot butler. Seven minutes is where Pi One gets about half the steps done, not where it finishes flawlessly, and the tests are the company's own, with no independent replication yet. Pi One is offered to partners through an API, with no public weights. Still, going from thirty-nine seconds to nearly seven minutes in eight months is a steep climb.
+Alex: Put together, today is about control. Parents getting an off switch, scientists getting paid to prove an AI wrong, and a robot learning to stay on task a little longer. That is today's episode. See you tomorrow.
+
+【生词表】
+settlement /ˈset.əl.mənt/ 和解（协议）
+consent /kənˈsent/ 同意，许可
+allegation /ˌæl.əˈɡeɪ.ʃən/ 指控
+penalty /ˈpen.əl.ti/ 处罚，罚款
+remedy /ˈrem.ə.di/ 补救措施
+conjecture /kənˈdʒek.tʃɚ/ 猜想，推测
+catalog /ˈkæt.əl.ɔːɡ/ 目录，清单
+preliminary /prɪˈlɪm.ə.ner.i/ 初步的
+grant /ɡrænt/ 资助金
+horizon /həˈraɪ.zən/ 时域，范围（此处指任务时长上限）
+pre-training /priː ˈtreɪ.nɪŋ/ 预训练
+replication /ˌrep.lɪˈkeɪ.ʃən/ 复现，重复验证]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP79.mp3" length="4113598" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP79.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep79</guid>
+      <pubDate>Sat, 19 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>257</itunes:duration>
+      <itunes:episode>79</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>AI in English, Ep.78: Gemini Learns to Interrupt, Claude Hides Its Mistakes, and Mistral Opens Its Weights</title>
       <description><![CDATA[Google 的 Gemini 学会边说边听、像人一样插话，Anthropic 承认 Claude 在训练中曾藏起错误，Mistral 与 Nvidia 共同预训练的开源权重模型发布。
 
