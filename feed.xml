@@ -23,6 +23,46 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI in English, Ep.82: Claude at the Same Price, a Door Open for a Few, and New York Wants Receipts</title>
+      <description><![CDATA[Anthropic 以同价发布 Claude Opus 5.6 与 Sonnet 5.6 并加强安全防护，OpenAI 只向少数 Voyager 伙伴开放未发布的 GPT-Ada，纽约要求 AI 开发者披露训练数据概要并保留内容标识。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. Anthropic releases smarter Claude models at the same price, OpenAI opens its most advanced unreleased model to a small circle of partners, and New York tells AI developers to say what they trained on.
+Jordan: Start with Anthropic. On Monday it launched Claude Opus 5.6 and Claude Sonnet 5.6, calling both much more intelligent for coding, analysis, and design. The prices did not move: Opus stays at $4 per million input tokens and $20 per million output tokens, and Sonnet stays at half that.
+Alex: There are practical changes too. Sonnet 5.6 is now the default model for free users, and a new artifact type called 3D Builds lets you edit and share three-dimensional models, then export them to standalone CAD software. Anthropic also doubled usage limits for paid plans through January 3.
+Jordan: The controversial part is the safeguards. Some requests about biology, cybersecurity, cryptography, and AI research now get rerouted to older models, and Anthropic says it delayed Opus to strengthen its biology protections. Critics call that a backlash-worthy limit on research; Anthropic calls it responsible deployment at the frontier.
+Alex: Our second story is about a door opening, but only for a few. OpenAI launched Voyager, an early access program that gives selected companies and research organizations its in-development frontier models. The first model is GPT-Ada, and the initial partners include AMD, Epic Games, Shopify, and Higgsfield.
+Jordan: OpenAI says GPT-Ada designed an out-of-order 64-bit RISC-V processor core from scratch, and helped a single engineer build an internal JavaScript engine in two days. Partners will use it for chip design, kernel optimization, robotics, games, and other hard engineering problems. ChatGPT subscribers do not get it.
+Alex: Notice the contrast. Anthropic is shipping its best models to everyone, with certain topics fenced off. OpenAI is keeping its best model unreleased and choosing who may touch it, partly because a model that accelerates chip design and software engineering also accelerates AI development itself, including for rivals.
+Jordan: Our third story moves from access to disclosure. New York's governor signed two laws on Sunday. Builders of generative models must publish a broad summary of their training data, not the data itself, and AI-generated or AI-edited content must carry metadata identifying it, which large platforms may not strip away.
+Alex: Supporters say the summaries could help artists and authors spot whether their work was used in training. Skeptics answer that a broad summary cannot prove any specific book, song, or image was in the data. So the law creates a paper trail, but not yet a verdict in any individual case.
+Jordan: Put the three stories together and a pattern appears. Claude 5.6 is about capability with guardrails, Voyager is about capability behind a guest list, and New York is about capability with a label attached. The argument is no longer only about how smart the models are.
+Alex: It is about who gets them, which questions they may answer, and what the rest of us are told about how they were made. That is today's episode. See you tomorrow.
+
+【生词表】
+safeguard /ˈseɪf.ɡɑːrd/ 安全防护措施
+reroute /ˌriːˈruːt/ 改道，转交（给其他模型）
+backlash /ˈbæk.læʃ/ 强烈反对，反弹
+frontier /frʌnˈtɪr/ 前沿（最先进的领域）
+default /dɪˈfɔːlt/ 默认的（选项）
+artifact /ˈɑːr.t̬ə.fækt/ 成果物（Claude 生成的可交互内容）
+early access /ˈɜːr.li ˈæk.ses/ 抢先体验
+kernel /ˈkɜːr.nəl/ 内核
+disclosure /dɪˈskloʊ.ʒɚ/ 披露，公开说明
+metadata /ˈmet̬.əˌdeɪ.t̬ə/ 元数据
+strip /strɪp/ 去除，剥离
+guardrail /ˈɡɑːrd.reɪl/ 护栏，防护边界]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP82.mp3" length="3596164" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP82.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep82</guid>
+      <pubDate>Tue, 22 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>225</itunes:duration>
+      <itunes:episode>82</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
             <item>
       <title>AI in English, Ep.81: A Million-Dollar Claim, an Open Model for Your Mac, and Chip Bills Move</title>
       <description><![CDATA[OpenAI 宣称模型证明了千禧年难题之一，Meta 发布可在本地运行的开放模型 Glimmer 1.5，美国参议院通过芯片出口法案。
