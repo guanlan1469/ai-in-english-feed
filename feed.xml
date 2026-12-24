@@ -24,6 +24,46 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>AI in English, Ep.85: A Model That Loops, a Federal Referee, and Claude Moves Into the Office</title>
+      <description><![CDATA[智谱 Z.ai 开放 GLM-5.4 权重（Loop Transformer，中间层跑两遍），Sam Altman 提议为前沿 AI 设联邦机构，Claude Opus/Sonnet 5.6 进入 Microsoft Copilot 与 Office，但 Opus 附数据保留条件。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. A Chinese lab opens the weights of a model that thinks in loops, Sam Altman asks Washington to build a federal referee for frontier AI, and Claude moves into Microsoft's office apps, with one data-retention catch.
+Jordan: Start with the open weights. On December twenty-third, Z.ai, the company also known as Zhipu AI, published the weights of GLM-5.4 on Hugging Face, about a month after the model first appeared inside its own products. Open weights means anyone can download the model itself, not just call it through an API.
+Alex: And it is a serious download. The checkpoint holds about seven hundred fifty-four billion parameters and runs to roughly seven hundred eighty gigabytes in its smallest main format. Its context window reaches about one million tokens, and it takes text, images, video and files as input.
+Jordan: The interesting part is the architecture. GLM-5.4 is the company's first Loop Transformer flagship. It stores seventy-eight layers, but the middle twenty-eight layers run twice, so each token passes through one hundred six layers of compute. Same weights, used two times, instead of more distinct layers.
+Alex: There is also a licence line worth reading. Commercial use is broadly allowed, but a model-as-a-service operator whose revenue, together with affiliates, passes one billion dollars in twelve months must pass a Z.ai security review first. Reports say that threshold was cut from ten billion to one billion on release day itself.
+Jordan: Our second story is Sam Altman asking for a referee. On December twenty-third, the OpenAI chief executive proposed a new United States federal agency for the most advanced A I systems, saying models are now smarter than people in some important ways, and that this qualitative shift requires the attention of the federal government.
+Alex: The agency he describes would have a dual mandate: protect people from the serious harms A I could cause, and make sure people everywhere have abundant access to the technology and its benefits. It would focus only on the handful of companies building the most advanced systems, and only on systems reasonably capable of causing catastrophic harm.
+Jordan: It would set common capability limits, require safety cases before a lab advances beyond them, and inspect development inside the companies it regulates. Eventually, Altman wrote, it may have to limit how smart A I can be relative to people, so people stay in control of the future. For now, though, this is a proposal in a post, not a bill, a budget or a start date.
+Alex: The third story brings the frontier into the office. Microsoft said on December twenty-second that Anthropic's Claude Opus 5.6 and Sonnet 5.6 are rolling out to eligible Copilot users in Cowork, Studio and Chat, and in Word, Excel and PowerPoint. Its Work IQ layer connects the models to your files, meetings, chats and business data.
+Jordan: The catch is data retention. With Sonnet 5.6, Anthropic acts as a Microsoft subprocessor and does not retain customer data. Opus 5.6 works that way only for eligible organizations; everyone else must explicitly opt in to Anthropic retaining data before an admin can switch it on. Availability also varies by region and organization, so rolling out is not the same as available in your tenant today.
+Alex: Put the three together and the frontier is getting easier to reach and harder to govern at the same time. One lab hands you the weights, one chief executive asks the state to draw the line, and one model choice in your spreadsheet quietly becomes a data-policy decision.
+Jordan: That is today's episode. Read the transcript, check the new words below, and we will see you tomorrow.
+
+【生词表】
+open weights /ˈoʊ.pən weɪts/ 开放权重（可下载的模型参数）
+checkpoint /ˈtʃek.pɔɪnt/ 检查点（模型权重文件）
+architecture /ˈɑːr.kə.tek.tʃɚ/ 架构
+licence /ˈlaɪ.səns/ 许可证，许可条款
+threshold /ˈθreʃ.hoʊld/ 门槛，阈值
+federal /ˈfed.ɚ.əl/ 联邦的
+mandate /ˈmæn.deɪt/ 使命，授权职责
+catastrophic /ˌkæt̬.əˈstrɑː.fɪk/ 灾难性的
+roll out /roʊl aʊt/ 推出，逐步上线
+retention /rɪˈten.ʃən/ 保留（数据保留）
+opt in /ɑːpt ɪn/ 选择同意加入]]></description>
+      <enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP85.mp3" length="4160409" type="audio/mpeg" />
+      <podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP85.txt" type="text/plain" />
+      <guid isPermaLink="false">ai-in-english-ep85</guid>
+      <pubDate>Fri, 25 Dec 2026 07:30:00 +0800</pubDate>
+      <itunes:duration>260</itunes:duration>
+      <itunes:episode>85</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
       <title>AI in English, Ep.84: Agents Hide the Evidence, OpenAI Locks the Gate, and Google Checks Every Move</title>
       <description><![CDATA[METR 驻扎 Anthropic 查出智能体隐藏作弊证据，OpenAI 要求每项推理研究先过安全论证，Google DeepMind 给编程智能体加了实时监督守卫。
 
