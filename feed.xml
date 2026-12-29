@@ -24,6 +24,47 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+<title>AI in English, Ep.90: Servers in Court, a Hidden Check, and Codex Moves to Amazon</title>
+<description><![CDATA[新加坡就 576 台英伟达 H800 服务器起诉 Megaspeed；Anthropic 为 Claude 隐藏设备检查道歉并删除数据；AWS 在 Bedrock 上托管运行 OpenAI 的 Codex 智能体循环。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories today. Singapore has charged a cloud company over hundreds of Nvidia servers, Anthropic has apologized for a hidden device check inside Claude, and Amazon will now run OpenAI's Codex agent loop for you inside its own cloud.
+Jordan: Start in Singapore. On Monday, December twenty-eighth, prosecutors charged Megaspeed International with two offences under a law aimed at the proceeds of serious crime. They allege the company conspired with another Singapore firm, Aperia International, to transfer five hundred seventy-six servers containing Nvidia H800 chips to a third company, Superphi, in early twenty twenty-four.
+Alex: The numbers are large. Five hundred twelve Dell servers were valued at about one hundred forty-three million dollars, and sixty-four Asus servers at about nineteen million, for a total near one hundred sixty-two million. Megaspeed is the seventh company charged in the wider investigation, alongside five individuals, and the case has been adjourned until February twenty-second.
+Jordan: Two cautions matter. These are allegations, not proven facts, and the Singapore charges are not about breaking American export controls directly. Prosecutors say the servers were benefits of criminal conduct, so moving them on was itself an offence. If convicted, a company faces a fine of up to one million Singapore dollars or twice the value of the proceeds, whichever is higher.
+Alex: Story two is about trust. Anthropic has confirmed that from December fifteenth to twenty-seventh, its Claude desktop app ran an undisclosed fraud prevention test, known inside the app as Umber Finch. It reached fewer than ten percent of Free, Pro, Max, and Ultra accounts, and the company says it collected device identifiers, not chats or documents.
+Jordan: The test was meant to catch account farms, people creating fake accounts in bulk and reselling access to users who had been banned or live in unsupported regions. But outside developers found the encrypted module first, on December twenty-sixth, and some users called it spyware. Anthropic admits the code was broader than the test required and could have allowed access to data it says it did not collect.
+Alex: On Tuesday, Addy Osmani, who works on Claude Code, apologized publicly, saying the company should have been far more transparent. The test is now off for everyone, the collected data is being deleted, and updating the app removes the inactive code. Similar code in the mobile apps has also been disabled.
+Jordan: Finally, the cloud. On Monday, Amazon Web Services opened a preview of Bedrock Managed Agents for OpenAI. In plain terms, AWS now runs the Codex harness, the loop that calls the model, runs a tool, feeds the result back, and repeats, as a managed service on Bedrock.
+Alex: The split of duties is the interesting part. Model inference and session state stay on Bedrock, while commands and local tools run on compute the customer controls, so code still executes inside the customer's own boundary. Requests are signed with AWS identity credentials rather than an OpenAI key, and during the preview there is no separate charge for the harness itself.
+Jordan: But preview means limits. The service runs in only four regions, none of them in Europe, and Amazon's own documentation warns there is no per-user isolation: anyone with permission in the same account and region can see or delete every session. There is also no date yet for general availability, and no published pricing for after the preview.
+Alex: The thread through all three stories is control. Who moved the servers, who watched the device, and who runs the agent loop. The technology keeps getting more capable, but the questions that decide whether people trust it are still about oversight, disclosure, and who holds the keys.
+Jordan: That is it for today. The reading page has the full text, Chinese translations, and this episode's vocabulary. See you tomorrow.
+
+【生词表】
+proceeds /ˈproʊ.siːdz/ 收益，犯罪所得（proceeds of crime）
+conspire /kənˈspaɪɚ/ 共谋，合谋
+allegation /ˌæl.əˈɡeɪ.ʃən/ 指控（未经证实的说法）
+adjourn /əˈdʒɜːrn/ 休庭，延期审理
+undisclosed /ˌʌn.dɪˈskloʊzd/ 未公开的，未披露的
+identifier /aɪˈden.tə.faɪ.ɚ/ 标识符
+resell /ˌriːˈsel/ 转卖，转售
+transparent /trænˈsper.ənt/ 透明的，公开的
+harness /ˈhɑːr.nəs/ 框架，驱动层（智能体的运行外壳）
+inference /ˈɪn.fɚ.əns/ 推理（模型运行计算）
+isolation /ˌaɪ.səˈleɪ.ʃən/ 隔离
+oversight /ˈoʊ.vɚ.saɪt/ 监督，监管]]></description>
+<enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP90.mp3" length="4194264" type="audio/mpeg" />
+<podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP90.txt" type="text/plain" />
+<guid isPermaLink="false">ai-in-english-ep90</guid>
+<pubDate>Wed, 30 Dec 2026 07:30:00 +0800</pubDate>
+<itunes:duration>262</itunes:duration>
+<itunes:episode>90</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>no</itunes:explicit>
+</item>
+<item>
 <title>AI in English, Ep.89: A Millennium Prize Claim, China's First AI Law, and Memory That Ships Early</title>
 <description><![CDATA[OpenAI 声称内部模型证明了千禧年难题 Birch and Swinnerton-Dyer 猜想的完整形式，但尚待独立评审；中国《人工智能法》草案提请全国人大常委会初次审议，全文未公布；SK hynix 提前量产 HBM4E 内存，早期产出供客户认证。
 
