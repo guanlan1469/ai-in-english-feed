@@ -24,6 +24,47 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+<title>AI in English, Ep.91: Gemini Code Is Stolen, Oracle Borrows for Chips, and Robot Brains Raise Billions</title>
+<description><![CDATA[谷歌确认 Gemini 代码在圣诞期间被窃；据报甲骨文借款约 157 亿美元购买 OpenAI 的 Jalapeño 芯片；蚂蚁孵化的 Robbyant 融资逾 60 亿元做机器人基础模型。
+
+【本期英文全文】
+
+Alex: Good morning, and welcome back to AI in English. Three stories to close out the year. Google has confirmed that someone stole code for two Gemini models over Christmas, Oracle is reportedly borrowing nearly sixteen billion dollars to buy OpenAI's own chips, and a Chinese robotics company has raised about eight hundred forty million dollars to build brains for robots.
+Jordan: Start with Google. On December twenty-ninth, the company confirmed that an attacker used a compromised employee credential to enter a standalone cloud testing environment on December twenty-fourth and twenty-fifth, and copied code for Gemini four Hydrogen and Gemini four Carbon, two models that were already released.
+Alex: Google says it blocked the access and is working with law enforcement. It found no sign of model tampering, no insider involvement, and no access to customer, user, or training data. But it has not said how much code was taken, or whether model weights, the numbers that make a model work, were among what walked out.
+Jordan: That silence is the story. A frontier model is guarded like a vault, yet the way in was one employee's credential and a test environment sitting apart from the main systems. Security people call this the weakest link problem: the strongest lock in the building does not matter if a side door is left open.
+Alex: Story two is about money, and a strange circle. According to The Information, Oracle has arranged nearly sixteen billion dollars in financing, reportedly fifteen point seven billion, to buy Jalapeño, the custom data center chip OpenAI co-developed with Broadcom. The lender, reportedly, is Broadcom itself.
+Jordan: So follow the loop. Broadcom helps design the chip and lends the money, Oracle buys the chips, and then Oracle leases that computing power back to OpenAI. It is described as the first financing deal built around OpenAI's own silicon, and it shows how far companies will go to secure compute without paying for it all up front.
+Alex: Two cautions. This is reported, not announced: no company has confirmed the terms, the price per chip, or a delivery schedule. And borrowing to buy hardware only works if the chips perform as promised and customers keep paying for the capacity. Debt turns a technology bet into a fixed bill.
+Jordan: Finally, robots. Robbyant, a robotics company incubated by Ant Group and founded in December twenty twenty-four, announced on December twenty-ninth that it had raised more than six billion yuan, about eight hundred forty million dollars, in a Series A round backed by more than twenty investors.
+Alex: Robbyant works on embodied foundation models, in plain terms, general-purpose brains that let a robot see, decide, and act in the physical world, rather than following one fixed program for one fixed task. The money is meant to push those models from the lab into real deployment.
+Jordan: The size of the round is the signal. A Series A is usually early money, yet this one is close to a billion dollars, which tells you investors think the next platform after chatbots is machines that move. Whether the technology is ready is a different question, and the announcement gives no revenue or customer numbers to judge by.
+Alex: The thread through all three stories is custody. Who holds the code, who holds the debt, and who holds the robot's brain. As AI moves from apps into infrastructure and physical machines, the hard questions are less about what the model can say, and more about who controls what it runs on.
+Jordan: That is it for today, and for this year. The reading page has the full text, Chinese translations, and this episode's vocabulary. See you tomorrow, and happy New Year.
+
+【生词表】
+credential /krəˈden.ʃəl/ 凭证（登录凭据）
+compromised /ˈkɑːm.prə.maɪzd/ 被攻陷的，已泄露的
+standalone /ˈstænd.ə.loʊn/ 独立的，单独的
+tampering /ˈtæm.pɚ.ɪŋ/ 篡改
+weights /weɪts/ 权重（模型参数）
+financing /ˈfaɪ.næn.sɪŋ/ 融资
+lender /ˈlen.dɚ/ 出借方，贷款方
+silicon /ˈsɪl.ɪ.kən/ 硅；芯片（自研芯片）
+lease /liːs/ 租赁；租回
+incubated /ˈɪŋ.kjə.beɪ.tɪd/ 孵化的
+embodied /ɪmˈbɑː.did/ 具身的（能感知并行动于物理世界）
+custody /ˈkʌs.tə.di/ 保管权，掌控权]]></description>
+<enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP91.mp3" length="3967730" type="audio/mpeg" />
+<podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP91.txt" type="text/plain" />
+<guid isPermaLink="false">ai-in-english-ep91</guid>
+<pubDate>Thu, 31 Dec 2026 07:30:00 +0800</pubDate>
+<itunes:duration>248</itunes:duration>
+<itunes:episode>91</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>no</itunes:explicit>
+</item>
+<item>
 <title>AI in English, Ep.90: Servers in Court, a Hidden Check, and Codex Moves to Amazon</title>
 <description><![CDATA[新加坡就 576 台英伟达 H800 服务器起诉 Megaspeed；Anthropic 为 Claude 隐藏设备检查道歉并删除数据；AWS 在 Bedrock 上托管运行 OpenAI 的 Codex 智能体循环。
 
