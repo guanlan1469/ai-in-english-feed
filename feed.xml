@@ -24,6 +24,45 @@ This show is AI-generated.]]></itunes:summary>
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://guanlan1469.github.io/ai-in-english-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+<title>AI in English, Ep.92: Grok Learns from Claude, Qwen Edits a Hundred Times, and a Robot Works Twenty Hours</title>
+<description><![CDATA[据报道 SpaceX 用 Claude 帮忙训练 Grok；阿里巴巴发布 Qwen-Image-3.5 与 Qwen-Audio-4；小米机器人大脑完成 20 小时工厂班次。
+
+【本期英文全文】
+
+Alex: Happy New Year, and welcome back to AI in English. Three stories to start twenty twenty-seven. SpaceX reportedly used Anthropic's Claude to help train Grok, Alibaba has shipped image and voice models that promise consistency, and a Xiaomi robot brain has worked a twenty-hour factory shift.
+Jordan: Start with the feud. The New York Times reported on December thirtieth, citing more than a dozen current and former SpaceX employees, that engineers spent more than a year comparing Grok's answers with Claude's, and at times feeding Claude's outputs into Grok's training.
+Alex: That technique is called distillation: one model learns from another model's answers. Inside one company it is normal, a big model teaching a smaller one. But Anthropic's commercial terms bar using its service to build a competing product, including training competing AI models. One coding project reportedly aimed for a million step-by-step Claude examples and stopped at about one hundred thousand.
+Jordan: In November, access for Grok training workers was cut off, while other engineers got it back within days. Elon Musk responded that he cut Anthropic off himself over a tainted data dispute, and called the Claude examples microscopic next to Grok's roughly one hundred thirty trillion training tokens. Neither company has confirmed the distillation claims on the record, so hold both accounts at arm's length.
+Alex: Story two is Alibaba. On December thirtieth it released Qwen-Image three point five, which the company says keeps an image consistent through more than one hundred consecutive edits. It accepts up to ten reference images, can output transparent files, and costs about one point two cents per one K image.
+Jordan: Alongside it came Qwen-Audio four, a voice family with full-duplex live conversation, meaning it can listen and speak at the same time, text-to-speech in one hundred thirty-eight languages, and speech recognition in one hundred fifty-three. No open weights were released, so this is a service you rent, not a model you take home.
+Alex: Why does consistency matter? Anyone can generate one good picture. Keeping the same face, the same product, and the same style across a hundred edits is what turns a demo into a tool a design team can actually use. The same goes for voice: a conversation that can be interrupted feels human in a way a walkie-talkie never will.
+Jordan: Finally, robots that clock in. Xiaomi says two robots running its Robotics two foundation model folded three thousand two hundred ninety-four boxes over twenty continuous hours at its electric vehicle factory. The same single set of weights also completed more than two hundred tasks it had not seen before, given through natural-language instructions.
+Alex: But read the fine print. Across ninety-six scored trials, the model fully succeeded fifty-four point two percent of the time. That is honest reporting, and it is also a coin flip. A factory can use a robot that works half the time only if a human is standing by to catch the other half.
+Jordan: Still, the direction is clear. Yesterday we talked about a robotics company raising nearly a billion dollars. Today the test is endurance: not a thirty-second demo, but a full shift, with the failure rate published next to the headline.
+Alex: The thread through all three stories is proof. Who taught your model, and were they allowed to? Does the picture stay the same on edit one hundred? Does the robot still work in hour twenty? In twenty twenty-seven, the claims are easy. The receipts are the product.
+Jordan: That is it for today. The reading page has the full text, Chinese translations, and this episode's vocabulary. See you tomorrow.
+
+【生词表】
+distillation /ˌdɪstɪˈleɪʃən/ 蒸馏（用一个模型的输出训练另一个模型）
+competing /kəmˈpiːtɪŋ/ 竞争的
+microscopic /ˌmaɪkrəˈskɑːpɪk/ 微不足道的
+at arm's length /æt ɑːrmz leŋθ/ 保持距离、存疑地看待
+consecutive /kənˈsekjətɪv/ 连续的
+reference image /ˈrefrəns ˈɪmɪdʒ/ 参考图
+transparent /trænsˈpærənt/ 透明的
+full-duplex /fʊl ˈduːpleks/ 全双工（同时听和说）
+endurance /ɪnˈdʊrəns/ 耐力
+receipts /rɪˈsiːts/ 凭证、证据（口语）]]></description>
+<enclosure url="https://guanlan1469.github.io/ai-in-english-feed/EP92.mp3" length="3812249" type="audio/mpeg" />
+<podcast:transcript url="https://guanlan1469.github.io/ai-in-english-feed/EP92.txt" type="text/plain" />
+<guid isPermaLink="false">ai-in-english-ep92</guid>
+<pubDate>Fri, 01 Jan 2027 07:30:00 +0800</pubDate>
+<itunes:duration>238</itunes:duration>
+<itunes:episode>92</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>no</itunes:explicit>
+</item>
+<item>
 <title>AI in English, Ep.91: Gemini Code Is Stolen, Oracle Borrows for Chips, and Robot Brains Raise Billions</title>
 <description><![CDATA[谷歌确认 Gemini 代码在圣诞期间被窃；据报甲骨文借款约 157 亿美元购买 OpenAI 的 Jalapeño 芯片；蚂蚁孵化的 Robbyant 融资逾 60 亿元做机器人基础模型。
 
